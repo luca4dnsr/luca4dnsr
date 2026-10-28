@@ -1,8 +1,6 @@
-## Hi there 👋
+## Hello World
 
-- 🔭 I’m currently working on Financial Machine Learning Project
-- 🌱 I’m currently learning python
-- 🤔 I’m looking for help with python
+- 🔭 I’m currently working on Finance Project
 - 💬 Ask me about nothing 
 - 📫 How to reach me: lit4ever@naver.com
 - 😄 Pronouns: He/Him
